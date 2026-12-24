@@ -1,0 +1,20 @@
+name: Lumen
+options:
+  bundleIdPrefix: com.zwyx
+targets:
+  Lumen:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.1"
+    sources: [Sources]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.zwyx.lumen
+        MARKETING_VERSION: "1.1"
+        CURRENT_PROJECT_VERSION: "1"
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_NSCameraUsageDescription: "Lumen needs the camera to take photos."
+        INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription: "Lumen saves photos to your library."
